@@ -15,7 +15,7 @@ def hello_world():
 
 
 # Formato 1: números no caminho da URL -> /soma/1/2
-@app.get("/soma/{numero1}/{numero2}")
+@app.post("/soma/{numero1}/{numero2}")
 def soma(numero1: int, numero2: int):
     total = numero1 + numero2
     return {"resultado": total}
